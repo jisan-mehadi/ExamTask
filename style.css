@@ -1,0 +1,193 @@
+
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body{
+    font-family: 'Poppins',sans-serif;
+    background: #ffffff;
+}
+.container{
+    width: 85%;
+    margin: auto;
+}
+img{
+    width: 100%;
+    display: block;
+}
+a{
+    text-decoration: nane;
+}
+ul{
+    list-style: none;
+}
+
+/*--recipesection--*/
+.recipeSection{
+    padding: 80px 0;
+}
+.recipeSection .container{
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+/*--leftside--*/
+.recipeLeft{
+    width: 70%;
+}
+.recipeLeft h2{
+    font-size: 32px;
+    font-weight: 600;
+}
+.titleLine{
+    width: 40px;
+    height: 3px;
+    background: #ff6b35;
+    margin-top: 8px;
+    margin-bottom: 30px;
+}
+
+/*--recipegrid--*/
+.recipeGrid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+}
+/*--recipecard--*/
+.recipeCard{
+    position: relative;
+}
+.recipeCard img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+.category{
+    position: absolute;
+    top: 165px;
+    left: 15px;
+    background:#ff6b35 ;
+    color: #fff;
+    font-size: 12px;
+    padding: 6px 14px;
+    border-radius: 3px;
+    text-transform: uppercase;
+}
+.recipeCard h3{
+    margin-top: 18px;
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: 600;
+}
+
+.recipeInfo{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 18px;
+    font-size: 14px;
+    color: #777;
+}
+.recipeInfo i{
+    color: #ff6b35;
+    margin-right: 6px;
+}
+
+.recipeRight{
+    width: 30%;
+}
+.recipeRight h2{
+    font-size: 32px;
+    font-weight: 600;
+}
+/*--popularitem--*/
+.popularItem{
+    display: flex;
+    gap: 18px;
+    margin-bottom: 25px;
+    align-items: flex-start;
+}
+.popularItem img{
+    width: 120px;
+    height: 95px;
+    object-fit: cover;
+    border-radius: 5ox;
+}
+.popularText span{
+    display: inline-block;
+    background: #f2f2f2;
+    color: #ff6b35;
+    font-size: 11px;
+    padding: 4px 10px;
+    text-transform: uppercase;
+    border-radius: 3px;
+    margin-bottom: 10px;
+}
+.popularText h4{
+    font-size: 18px;
+    line-height: 26px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+.popularText p{
+    color: #777;
+    margin-right: 14px;
+}
+.popularText i{
+    color: #ff6b35;
+    margin-right: 5px;
+}
+
+/*--hovereffect--*/
+.recipeCard img,
+.popularItem img{
+    transition: .4s;
+}
+.recipeCard h3:hover img,
+.popularItem:hover img{
+    transform: scale(1.05);
+}
+.recipeCard h3:hover,
+.popularItem h4:hover{
+    color: #ff6b35;
+    cursor: pointer;
+}
+/*--responsive--*/
+@media(max-width:992px){
+
+    .recipeSection.container{
+        flex-direction: column;
+
+    }
+    .recipeLeft,
+    .recipeRight{
+        width: 100%;
+    }
+    .recipeGrid{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+@media(max-width:768px){
+    .recipeGrid{
+        grid-template-columns: 1fr;
+    }
+    .popularItem{
+        flex-direction: column;
+    }
+    .recipeItem img{
+        width: 100%;
+        height: 220;
+    }
+}
+.banner{
+    margin-bottom: 40px;
+}
+
+.banner img,
+    
+    footer img{
+       width: 100%;
+       display: block;
+    }
